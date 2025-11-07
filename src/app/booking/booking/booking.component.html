@@ -1,0 +1,28 @@
+<div class="container mt-4">
+    <h1 class="text-center">Book Your Stay</h1>
+  
+    <form (submit)="bookHotel()" class="booking-form">
+      <div class="mb-3">
+        <label for="userId" class="form-label">User ID</label>
+        <input type="text" id="userId" class="form-control" [(ngModel)]="bookingData.userId" required>
+      </div>
+  
+      <div class="mb-3">
+        <label for="hotelId" class="form-label">Hotel ID</label>
+        <input type="text" id="hotelId" class="form-control" [(ngModel)]="bookingData.hotelId" required>
+      </div>
+  
+      <div class="mb-3">
+        <label for="checkIn" class="form-label">Check-In Date</label>
+        <input type="date" id="checkIn" class="form-control" [(ngModel)]="bookingData.checkIn" required>
+      </div>
+  
+      <div class="mb-3">
+        <label for="checkOut" class="form-label">Check-Out Date</label>
+        <input type="date" id="checkOut" class="form-control" [(ngModel)]="bookingData.checkOut" required>
+      </div>
+  
+      <button type="submit" class="btn btn-primary">Book Now</button>
+    </form>
+  </div>
+  
